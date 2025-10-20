@@ -1,7 +1,7 @@
 The self-contain notebook: Framework.ipynb, including: loading data, feature extraction, model building, making inference, analyse predictions.
 
 
-Python Files:
+**Python Files**:
 
 1. models: the proposed self and cross-MHA models
 2. models_text_audio: single modal models (text & audio)
@@ -11,7 +11,7 @@ Python Files:
 6. extract_audio_features: run to extract features from the raw audio data using Wav2Vec 2.0
  
 
-Jupyter Notebooks:
+**Jupyter Notebooks**:
 
 1. Training.ipynb: notebook for training the proposed self-MHA and cross-MHA models
 2. Training (single modality).ipynb: notebook for training the single modality models
@@ -21,7 +21,7 @@ Jupyter Notebooks:
 6. Framework.ipynb: a self-contain notebook that can be used for making inference
 
 
-Other Files:
+**Other Files**:
 
 1. Folds: sample ids after shuffling for each fold of cross-validation
 2. model_sa.pt: the best self-MHA model checkpoint, can be loaded when making inference
@@ -30,10 +30,11 @@ Other Files:
 5. Data/Inference/sample labels.txt: a TXT file containing the labels
 
 
-Folders:
+**Folders**:
 
 1. Data: download the IEMOCAP dataset into this folder for training
 2. Data/Folds: contains the fold ids for cross-validation splits
 3. Data/Inference/Models: contains the trained models checkpoints
 4. Data/Inference/sample audio: contains 14 sample audio files for testing the framework
+
 
